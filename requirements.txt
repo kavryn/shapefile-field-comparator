@@ -1,0 +1,6 @@
+geopandas==1.1.1
+types-geopandas==1.1.1.20250829
+pyogrio>=0.9
+shapely>=2.0
+rtree>=1.2
+pandas>=2.0
