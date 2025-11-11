@@ -127,6 +127,14 @@ def compare1869():
     print("=== 1869. Comparing field 'CmC' between CmC and CmCp ===")
     main(SHP_1869_CmC, SHP_1869_CmCp, 'N1869', "CmC")
 
+def compare1857():
+    SHP_1857_Cr = "data/01_GAL_1857_Cr/01_GAL_1857_Cr.shp"
+    SHP_1857_DP = "data/02_GAL_1857_DP/02_GAL_1857_DP.shp"
+
+    ## Cr field
+    print("=== 1857. Comparing field 'Cr' between Cr and DP ===")
+    main(SHP_1857_Cr, SHP_1857_DP, 'N1857', "Cr")
+
 if __name__ == "__main__":
     pandas.set_option('display.max_columns', None)
     pandas.set_option('display.width', 1000)
@@ -136,3 +144,4 @@ if __name__ == "__main__":
     compare1890()
     compare1880()
     compare1869()
+    compare1857()
